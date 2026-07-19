@@ -1,0 +1,6 @@
+{
+  "name": "Tenun Desa Sade Lombok E-Commerce",
+  "description": "An elegant, full-stack, premium e-commerce platform for the traditional woven fabric of Sade Village in Lombok. Features real-time ordering, user dashboards, a custom fabric configurator, secure JWT auth, and an integrated admin panel for tracking sales, reviewing payment proofs, and managing inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
